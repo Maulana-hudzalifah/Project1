@@ -1,0 +1,92 @@
+body {
+    background-image: linear-gradient(135deg, hsl(260, 40%, 10%), hsl(220, 50%, 15%));
+    margin: 0;
+}
+
+.navbar {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    padding: 0 26px;
+    height: 10vh;
+}
+
+.nav-logo a {
+    text-decoration: none;
+    color: white;
+    font-family: "Space Grotesk";
+}
+
+.nav-menu {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+    letter-spacing: 0.02em;
+}
+
+.nav-menu a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-family: "Space Grotesk";
+}
+
+.nav-menu a:hover {
+    color: hsl(36, 100%, 50%);
+}
+
+.about {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px;
+}
+.about-wrapper {
+    display: flex;
+    gap: 46px;
+    align-items: center;
+    margin-left: 40px;
+
+}
+.about h1 {
+    font-family: "Space Grotesk";
+    color: hsl(36, 100%, 50%);
+}
+
+.about-subtitle {
+    font-family: "Space Grotesk";
+    color: hsl(36, 100%, 50%);
+    max-width: 330px;
+}
+.about-left .about-bio{
+    color: hsl(36, 100%, 50%);
+    max-width: 450px;
+}
+
+.about-image img {
+    max-width: 250px;
+    border-radius:13px ;
+    height: auto;
+    width: 100%;
+    margin-left: 170px;
+    object-fit: cover;
+}
+.about-image img:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.8), 
+              0 0 30px 2px hsla(190, 100%, 50%, 0.3);
+}
+
+.skills i{
+    font-size: 48px;
+    margin-left: 100px;
+}
+@media (max-width:640px){
+    .about-wrapper{
+        flex-direction: column;
+    }
+    .about-img img{
+        width: 100%;
+    }
+    .skills{
+        flex-wrap: wrap;
+    }
+}
